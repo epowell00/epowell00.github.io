@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Your Orders – TestMart</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-page="orders">
+  <header id="site-header"></header>
+  <main>
+    <div id="alert" class="alert" role="alert" data-testid="alert" hidden>
+      <span id="alert-message" class="alert-message" data-testid="alert-message"></span>
+      <button type="button" id="alert-dismiss" class="alert-dismiss" data-testid="alert-dismiss" aria-label="Dismiss message">&times;</button>
+    </div>
+    <h1>Your Orders</h1>
+    <div id="orders-empty" class="empty-state" data-testid="orders-empty" hidden>
+      <h2>No orders yet</h2>
+      <a href="products.html" class="btn btn-primary">Start shopping</a>
+    </div>
+    <div id="orders-list" data-testid="orders-list"></div>
+  </main>
+  <footer>TestMart is a fake store for practicing test automation. No real orders or payments are processed.</footer>
+</body>
+</html>
